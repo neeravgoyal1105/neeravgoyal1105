@@ -100,7 +100,9 @@ Currently participating in the **Dr. G. Viswanathan 100 Days of DSA Challenge**.
 ## 🌌 3D Contribution Graph
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/neeravgoyal1105/neeravgoyal1105/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub Contribution Graph"/>
+  <img src="./profile-3d-contrib/profile-green-animate.svg"
+       width="100%"
+       alt="Animated 3D Contribution Graph"/>
 </p>
 
 ---
