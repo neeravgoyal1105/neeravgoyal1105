@@ -51,7 +51,7 @@
 
 ### Neerav's GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=neeravgoyal1105&show_icons=true&theme=midnight-purple&hide_border=true&include_all_commits=true" width="100%"/>
+<img src="https://github-stats-extended.vercel.app/api?username=neeravgoyal1105&show_icons=true&theme=midnight-purple&hide_border=true&include_all_commits=true" width="100%"/>
 
 </td>
 <td width="50%" align="center">
